@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS expenses (
+    id SERIAL PRIMARY KEY,
+    amount INTEGER NOT NULL,
+    category VARCHAR(255) NOT NULL,
+    date VARCHAR(255) NOT NULL,
+    comment VARCHAR(255)
+);
